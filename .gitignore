@@ -1,0 +1,31 @@
+# Каталоги, генерируемые Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+qdb/
+
+# Файлы рабочей области и состояния
+*.qws
+*.jdi
+*.srf
+*.cdf
+*.bak
+*~
+
+# Отчёты компиляции
+*.rpt
+*.summary
+*.smsg
+*.pin
+
+# Выходные файлы программирования
+*.sof
+*.pof
+*.rbf
+*.jic
+
+# Временные файлы IP-ядер
+*/synth/
+*/sim/
